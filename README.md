@@ -215,6 +215,12 @@ MOV AX,276DH
 NOT AX
 RET
 ```
+
+<img width="1193" height="1280" alt="image" src="https://github.com/user-attachments/assets/9edead18-0682-45de-83ba-e78b8409be5a" />
+<img width="798" height="1280" alt="image" src="https://github.com/user-attachments/assets/02f9cf5e-1b39-4df6-b5b7-f3657d0a28b3" />
+<img width="866" height="1280" alt="image" src="https://github.com/user-attachments/assets/abeb9479-a570-4fe1-af46-8122489969ef" />
+<img width="697" height="1280" alt="image" src="https://github.com/user-attachments/assets/a003c79f-b0ef-410f-a6aa-258f7c46f75f" />
+
 ## OUTPUT:
 
 <img width="1902" height="1023" alt="Screenshot 2026-11-30 151118" src="https://github.com/user-attachments/assets/961b0633-d5dc-4758-982b-efae8a50b164" />
